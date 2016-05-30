@@ -1,5 +1,7 @@
 Here is a list of notations and definitions not explained in the Programmer's Reference Manual.
 
+Xn denotes either a data or address register.
+
 ## Dn
 Register Direct.
 
@@ -9,8 +11,6 @@ This addressing mode specifies that the operand is in one of the data registers.
 Register Direct.
 
 This addressing mode specifies that the operand is in one of the address registers.
-
-Xn denotes either a data or address register.
 
 ## (An)
 Register Indirect.
