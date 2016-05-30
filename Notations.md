@@ -2,7 +2,7 @@ Here is a list of notations and definitions not explained in the Programmer's Re
 
 Xn and Rn denotes either a data or address register.
 
-## <ea>
+## `<ea>`
 Effective Address.
 
 Determines the addressing mode in many situations.
