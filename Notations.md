@@ -1,6 +1,6 @@
-Here is a list of notations and definitions not explained in the Programmer's Reference Manual.
+Here is a list of notations and definitions briefly explained in the Programmer's Reference Manual, page 3-2.
 
-Xn and Rn denotes either a data or address register.
+Rn denotes either a data or address register.
 
 ## `<ea>`
 Effective Address.
@@ -16,6 +16,9 @@ This addressing mode specifies that the operand is in one of the data registers.
 Register Direct.
 
 This addressing mode specifies that the operand is in one of the address registers.
+
+## Xn
+Index Register.
 
 ## (An)
 Register Indirect.
