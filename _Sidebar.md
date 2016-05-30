@@ -1,3 +1,3 @@
 # Moo68k Manual
 
-1. [Notations](notations.md)
+1. [Notations](Notations)
