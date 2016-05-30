@@ -54,7 +54,7 @@ a .W extension. When an extension is not specified, the assembler assumes the sh
 If the �.W� extension is not provided and the number is a mathematical expression containing a relative label (i.e. a procedure or function name or local label within the code) the assembler assumes an implied PC-relative addressing mode should be used
 
 ## `#`
-Immidiate
+Immediate
 
 This addressing mode requires either one or two words of extension depending on the size of the operation.
 
