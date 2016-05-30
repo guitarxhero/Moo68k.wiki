@@ -1,6 +1,11 @@
 Here is a list of notations and definitions not explained in the Programmer's Reference Manual.
 
-Xn denotes either a data or address register.
+Xn and Rn denotes either a data or address register.
+
+## <ea>
+Effective Address.
+
+Determines the addressing mode in many situations.
 
 ## Dn
 Register Direct.
