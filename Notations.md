@@ -51,7 +51,7 @@ This addressing mode requires one word of extension.
 The operand is in a memory location specified by the given address. This mode is specified when an address is followed by 
 a .W extension. When an extension is not specified, the assembler assumes the short address mode is requested.
 
-If the �.W� extension is not provided and the number is a mathematical expression containing a relative label (i.e. a procedure or function name or local label within the code) the assembler assumes an implied PC-relative addressing mode should be used
+If the .W extension is not provided and the number is a mathematical expression containing a relative label (i.e. a procedure or function name or local label within the code) the assembler assumes an implied PC-relative addressing mode should be used
 
 ## `#`
 Immediate
