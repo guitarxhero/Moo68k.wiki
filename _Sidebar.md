@@ -1,8 +1,8 @@
 # Moo68k Manual
 
-`I.` Preface
+I. Preface
 
-`II.` Table of contents
+II. Table of contents
 
 1. Introduction
 2. Usage
@@ -13,4 +13,4 @@
 1. Model
 2. [Notations](Notations)
 
-`I.` FAQ
+I. FAQ
