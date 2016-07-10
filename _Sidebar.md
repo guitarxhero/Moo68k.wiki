@@ -12,4 +12,5 @@ II. Table of contents
 
 1. Model
 2. [Notations](Notations)
+
 I. FAQ
