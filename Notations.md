@@ -90,4 +90,4 @@ Source:
 - [68k.hax.com](http://68k.hax.com/)
 
 Note:
-- Some of the notations were changes to reflect the Programmer's Reference Manual.
+- Some of the notations were modified to reflect the Programmer's Reference Manual more properly.
